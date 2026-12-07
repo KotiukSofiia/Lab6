@@ -1,0 +1,14 @@
+# Завантажені під час запуску дані
+st_repo/
+ztu_pdfs/
+# Індекси й ваги моделей
+*.faiss
+*.index
+*.pkl
+*.safetensors
+*.bin
+.cache/
+# Службові
+.ipynb_checkpoints/
+__pycache__/
+flagged/
